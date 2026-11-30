@@ -24,5 +24,5 @@ Each run prints `quit=yes saver=ran` or `quit=yes saver=skipped`.
 
 | Yazi | saver skipped |
 |---|---|
-| nightly a7293f9 (2026-11-29) | 2 of 3 runs |
+| nightly a7293f9 (2026-11-29) | 3 of 8 runs |
 | 26.9.1 | 2 of 6 runs |
